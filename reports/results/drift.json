@@ -1,0 +1,350 @@
+{
+  "0_no_change": {
+    "alert": false,
+    "max_psi": 0.0042,
+    "n_features_drifting": 0,
+    "flag_rate": 0.38949152542372883,
+    "accuracy": 0.7306779661016949,
+    "true_at_risk_rate": 0.47847457627118645,
+    "features": {
+      "log_clicks": {
+        "psi": 0.0023,
+        "ks_stat": 0.0157,
+        "ks_p": 0.5129553315132925,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "active_days": {
+        "psi": 0.0038,
+        "ks_stat": 0.0147,
+        "ks_p": 0.5953926202503844,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "log_clicks_per_day": {
+        "psi": 0.0024,
+        "ks_stat": 0.0206,
+        "ks_p": 0.19605588719755693,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "first_active_day": {
+        "psi": 0.0023,
+        "ks_stat": 0.0191,
+        "ks_p": 0.27040788360529056,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "forum_share": {
+        "psi": 0.0021,
+        "ks_stat": 0.0105,
+        "ks_p": 0.9211306822813643,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "quiz_share": {
+        "psi": 0.003,
+        "ks_stat": 0.0159,
+        "ks_p": 0.4968024958483763,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "content_share": {
+        "psi": 0.0032,
+        "ks_stat": 0.014,
+        "ks_p": 0.652611874187223,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "early_score": {
+        "psi": 0.0042,
+        "ks_stat": 0.0096,
+        "ks_p": 0.9605827034012464,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "n_early_submissions": {
+        "psi": 0.0012,
+        "ks_stat": 0.0088,
+        "ks_p": 0.9825954948442757,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "num_of_prev_attempts": {
+        "psi": 0.0001,
+        "ks_stat": 0.0034,
+        "ks_p": 1.0,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "studied_credits": {
+        "psi": 0.001,
+        "ks_stat": 0.0119,
+        "ks_p": 0.8302692310478885,
+        "status": "stable",
+        "ks_drift": false
+      }
+    }
+  },
+  "1_mobile_app_logging": {
+    "alert": true,
+    "max_psi": 1.1275,
+    "n_features_drifting": 2,
+    "flag_rate": 0.36186440677966103,
+    "accuracy": 0.7247457627118644,
+    "true_at_risk_rate": 0.47847457627118645,
+    "features": {
+      "log_clicks": {
+        "psi": 0.3171,
+        "ks_stat": 0.2217,
+        "ks_p": 5.647807558515513e-117,
+        "status": "major",
+        "ks_drift": true
+      },
+      "active_days": {
+        "psi": 0.0038,
+        "ks_stat": 0.0147,
+        "ks_p": 0.5953926202503844,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "log_clicks_per_day": {
+        "psi": 1.1275,
+        "ks_stat": 0.4297,
+        "ks_p": 5.1e-322,
+        "status": "major",
+        "ks_drift": true
+      },
+      "first_active_day": {
+        "psi": 0.0023,
+        "ks_stat": 0.0191,
+        "ks_p": 0.27040788360529056,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "forum_share": {
+        "psi": 0.0021,
+        "ks_stat": 0.0105,
+        "ks_p": 0.9211306822813643,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "quiz_share": {
+        "psi": 0.003,
+        "ks_stat": 0.0159,
+        "ks_p": 0.4968024958483763,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "content_share": {
+        "psi": 0.0032,
+        "ks_stat": 0.014,
+        "ks_p": 0.652611874187223,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "early_score": {
+        "psi": 0.0042,
+        "ks_stat": 0.0096,
+        "ks_p": 0.9605827034012464,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "n_early_submissions": {
+        "psi": 0.0012,
+        "ks_stat": 0.0088,
+        "ks_p": 0.9825954948442757,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "num_of_prev_attempts": {
+        "psi": 0.0001,
+        "ks_stat": 0.0034,
+        "ks_p": 1.0,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "studied_credits": {
+        "psi": 0.001,
+        "ks_stat": 0.0119,
+        "ks_p": 0.8302692310478885,
+        "status": "stable",
+        "ks_drift": false
+      }
+    }
+  },
+  "2_new_course_mix": {
+    "alert": true,
+    "max_psi": 0.4078,
+    "n_features_drifting": 9,
+    "flag_rate": 0.4849137931034483,
+    "accuracy": 0.6691810344827587,
+    "true_at_risk_rate": 0.44073275862068967,
+    "features": {
+      "log_clicks": {
+        "psi": 0.4078,
+        "ks_stat": 0.2637,
+        "ks_p": 2.496788104358944e-83,
+        "status": "major",
+        "ks_drift": true
+      },
+      "active_days": {
+        "psi": 0.2386,
+        "ks_stat": 0.2112,
+        "ks_p": 2.304639245859115e-53,
+        "status": "moderate",
+        "ks_drift": true
+      },
+      "log_clicks_per_day": {
+        "psi": 0.3412,
+        "ks_stat": 0.2519,
+        "ks_p": 5.615103882827251e-76,
+        "status": "major",
+        "ks_drift": true
+      },
+      "first_active_day": {
+        "psi": 0.0729,
+        "ks_stat": 0.1149,
+        "ks_p": 4.998970012247605e-16,
+        "status": "stable",
+        "ks_drift": true
+      },
+      "forum_share": {
+        "psi": 0.3163,
+        "ks_stat": 0.1478,
+        "ks_p": 2.915678506941387e-26,
+        "status": "major",
+        "ks_drift": true
+      },
+      "quiz_share": {
+        "psi": 0.2672,
+        "ks_stat": 0.1693,
+        "ks_p": 2.316168015401288e-34,
+        "status": "major",
+        "ks_drift": true
+      },
+      "content_share": {
+        "psi": 0.1486,
+        "ks_stat": 0.1731,
+        "ks_p": 6.978435868952221e-36,
+        "status": "moderate",
+        "ks_drift": true
+      },
+      "early_score": {
+        "psi": 0.1009,
+        "ks_stat": 0.1048,
+        "ks_p": 2.0920025853185042e-13,
+        "status": "moderate",
+        "ks_drift": true
+      },
+      "n_early_submissions": {
+        "psi": 0.058,
+        "ks_stat": 0.0847,
+        "ks_p": 6.853542617257667e-09,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "num_of_prev_attempts": {
+        "psi": 0.0012,
+        "ks_stat": 0.0112,
+        "ks_p": 0.9948161218614257,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "studied_credits": {
+        "psi": 0.1746,
+        "ks_stat": 0.1257,
+        "ks_p": 4.220204109579326e-19,
+        "status": "moderate",
+        "ks_drift": true
+      }
+    }
+  },
+  "3_concept_drift_tutoring": {
+    "alert": false,
+    "max_psi": 0.0042,
+    "n_features_drifting": 0,
+    "flag_rate": 0.38949152542372883,
+    "accuracy": 0.699322033898305,
+    "true_at_risk_rate": 0.35322033898305083,
+    "features": {
+      "log_clicks": {
+        "psi": 0.0023,
+        "ks_stat": 0.0157,
+        "ks_p": 0.5129553315132925,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "active_days": {
+        "psi": 0.0038,
+        "ks_stat": 0.0147,
+        "ks_p": 0.5953926202503844,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "log_clicks_per_day": {
+        "psi": 0.0024,
+        "ks_stat": 0.0206,
+        "ks_p": 0.19605588719755693,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "first_active_day": {
+        "psi": 0.0023,
+        "ks_stat": 0.0191,
+        "ks_p": 0.27040788360529056,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "forum_share": {
+        "psi": 0.0021,
+        "ks_stat": 0.0105,
+        "ks_p": 0.9211306822813643,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "quiz_share": {
+        "psi": 0.003,
+        "ks_stat": 0.0159,
+        "ks_p": 0.4968024958483763,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "content_share": {
+        "psi": 0.0032,
+        "ks_stat": 0.014,
+        "ks_p": 0.652611874187223,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "early_score": {
+        "psi": 0.0042,
+        "ks_stat": 0.0096,
+        "ks_p": 0.9605827034012464,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "n_early_submissions": {
+        "psi": 0.0012,
+        "ks_stat": 0.0088,
+        "ks_p": 0.9825954948442757,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "num_of_prev_attempts": {
+        "psi": 0.0001,
+        "ks_stat": 0.0034,
+        "ks_p": 1.0,
+        "status": "stable",
+        "ks_drift": false
+      },
+      "studied_credits": {
+        "psi": 0.001,
+        "ks_stat": 0.0119,
+        "ks_p": 0.8302692310478885,
+        "status": "stable",
+        "ks_drift": false
+      }
+    }
+  }
+}

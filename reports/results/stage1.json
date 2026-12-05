@@ -1,0 +1,161 @@
+{
+  "k": 5,
+  "k_votes_silhouette_db_ch": [
+    5,
+    5,
+    5
+  ],
+  "criteria": [
+    {
+      "k": 2,
+      "inertia": 140278.152,
+      "km_silhouette": 0.55,
+      "km_davies_bouldin": 0.571,
+      "km_calinski_harabasz": 13917.5012,
+      "agg_silhouette": 0.5827,
+      "agg_davies_bouldin": 0.3204,
+      "agg_calinski_harabasz": 2447.8635
+    },
+    {
+      "k": 3,
+      "inertia": 108351.166,
+      "km_silhouette": 0.2582,
+      "km_davies_bouldin": 1.2689,
+      "km_calinski_harabasz": 13354.2461,
+      "agg_silhouette": 0.2271,
+      "agg_davies_bouldin": 1.0945,
+      "agg_calinski_harabasz": 2237.6071
+    },
+    {
+      "k": 4,
+      "inertia": 82386.1142,
+      "km_silhouette": 0.312,
+      "km_davies_bouldin": 1.0536,
+      "km_calinski_harabasz": 14806.4994,
+      "agg_silhouette": 0.2613,
+      "agg_davies_bouldin": 1.0339,
+      "agg_calinski_harabasz": 2366.8947
+    },
+    {
+      "k": 5,
+      "inertia": 64084.3062,
+      "km_silhouette": 0.3311,
+      "km_davies_bouldin": 0.9468,
+      "km_calinski_harabasz": 16381.3964,
+      "agg_silhouette": 0.2637,
+      "agg_davies_bouldin": 1.0866,
+      "agg_calinski_harabasz": 2471.6571
+    },
+    {
+      "k": 6,
+      "inertia": 56803.4269,
+      "km_silhouette": 0.2866,
+      "km_davies_bouldin": 1.0376,
+      "km_calinski_harabasz": 15540.5443,
+      "agg_silhouette": 0.2399,
+      "agg_davies_bouldin": 1.2036,
+      "agg_calinski_harabasz": 2475.9719
+    },
+    {
+      "k": 7,
+      "inertia": 51739.3546,
+      "km_silhouette": 0.2768,
+      "km_davies_bouldin": 1.0861,
+      "km_calinski_harabasz": 14698.4227,
+      "agg_silhouette": 0.2175,
+      "agg_davies_bouldin": 1.23,
+      "agg_calinski_harabasz": 2357.2668
+    },
+    {
+      "k": 8,
+      "inertia": 48204.0804,
+      "km_silhouette": 0.2679,
+      "km_davies_bouldin": 1.1442,
+      "km_calinski_harabasz": 13831.1509,
+      "agg_silhouette": 0.2059,
+      "agg_davies_bouldin": 1.2572,
+      "agg_calinski_harabasz": 2272.0611
+    }
+  ],
+  "kmeans_vs_ward_ari": 0.4825770072078058,
+  "kmeans_seed_ari": "0.992 \u00b1 0.005",
+  "bootstrap_ari_kmeans": "0.979 \u00b1 0.008",
+  "bootstrap_ari_ward": "0.475 \u00b1 0.058",
+  "pca_explained_2d": 0.6823017719189064,
+  "silhouette_real": 0.33109843077782347,
+  "null_silhouette": "0.180 \u00b1 0.003",
+  "null_davies_bouldin": "1.410 \u00b1 0.006",
+  "null_bootstrap_ari": "0.747 \u00b1 0.110",
+  "profiles": [
+    {
+      "cluster": 0,
+      "size": 1733,
+      "clicks": 0.0,
+      "active_days": 0.222,
+      "first_active_day": 54.52,
+      "forum_share": 0.001,
+      "quiz_share": 0.001,
+      "content_share": 0.013,
+      "early_score": 9.039,
+      "at_risk_rate": 0.929,
+      "share": 0.059,
+      "name": "Ghosts (almost never log in)"
+    },
+    {
+      "cluster": 1,
+      "size": 4380,
+      "clicks": 254.0,
+      "active_days": 15.127,
+      "first_active_day": 4.334,
+      "forum_share": 0.082,
+      "quiz_share": 0.496,
+      "content_share": 0.241,
+      "early_score": 66.661,
+      "at_risk_rate": 0.531,
+      "share": 0.148,
+      "name": "Quiz-focused"
+    },
+    {
+      "cluster": 2,
+      "size": 9032,
+      "clicks": 754.0,
+      "active_days": 34.886,
+      "first_active_day": 1.172,
+      "forum_share": 0.21,
+      "quiz_share": 0.115,
+      "content_share": 0.483,
+      "early_score": 79.559,
+      "at_risk_rate": 0.287,
+      "share": 0.306,
+      "name": "Steady high-engagement"
+    },
+    {
+      "cluster": 3,
+      "size": 5730,
+      "clicks": 269.5,
+      "active_days": 21.127,
+      "first_active_day": 2.881,
+      "forum_share": 0.511,
+      "quiz_share": 0.059,
+      "content_share": 0.193,
+      "early_score": 68.178,
+      "at_risk_rate": 0.413,
+      "share": 0.194,
+      "name": "Forum socialisers"
+    },
+    {
+      "cluster": 4,
+      "size": 8621,
+      "clicks": 116.0,
+      "active_days": 10.213,
+      "first_active_day": 5.767,
+      "forum_share": 0.096,
+      "quiz_share": 0.036,
+      "content_share": 0.586,
+      "early_score": 49.607,
+      "at_risk_rate": 0.605,
+      "share": 0.292,
+      "name": "Light content readers"
+    }
+  ]
+}

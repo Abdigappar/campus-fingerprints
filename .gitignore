@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+mlflow.db
+mlruns/
+mlartifacts/
+.pytest_cache/
+.ruff_cache/
+.venv/

@@ -1,0 +1,14 @@
+# Full project: data prep, all 5 stages, notebook, tests
+-r requirements-api.txt
+pyreadr==0.5.9
+matplotlib==3.11.2
+seaborn==0.13.2
+torch==2.15.0
+mlflow==3.18.0
+jupyter
+nbconvert==7.17.2
+ipykernel==7.4.0
+# dev / CI
+pytest==9.1.1
+httpx==0.29.0
+ruff==0.17.6

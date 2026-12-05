@@ -1,0 +1,9 @@
+# Minimal set to run the API (used by Dockerfile and CI tests)
+fastapi==0.165.1
+uvicorn==0.54.0
+pydantic==2.13.5
+scikit-learn==1.9.1
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+joblib==1.6.0

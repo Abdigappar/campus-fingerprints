@@ -1,0 +1,713 @@
+{
+  "audits": {
+    "disability": {
+      "N": {
+        "n": 5307,
+        "tpr": 0.621,
+        "flag_rate": [
+          0.379,
+          0.366,
+          0.392
+        ],
+        "fpr": [
+          0.166,
+          0.152,
+          0.179
+        ]
+      },
+      "Y": {
+        "n": 593,
+        "tpr": 0.657,
+        "flag_rate": [
+          0.484,
+          0.444,
+          0.524
+        ],
+        "fpr": [
+          0.25,
+          0.194,
+          0.301
+        ]
+      }
+    },
+    "deprived": {
+      "most deprived 30%": {
+        "n": 1862,
+        "tpr": 0.666,
+        "flag_rate": [
+          0.461,
+          0.438,
+          0.483
+        ],
+        "fpr": [
+          0.195,
+          0.166,
+          0.223
+        ]
+      },
+      "other": {
+        "n": 4038,
+        "tpr": 0.602,
+        "flag_rate": [
+          0.357,
+          0.341,
+          0.372
+        ],
+        "fpr": [
+          0.165,
+          0.148,
+          0.18
+        ]
+      }
+    },
+    "age_band": {
+      "0-35": {
+        "n": 4095,
+        "tpr": 0.637,
+        "flag_rate": [
+          0.408,
+          0.393,
+          0.423
+        ],
+        "fpr": [
+          0.175,
+          0.158,
+          0.191
+        ]
+      },
+      "35-55": {
+        "n": 1752,
+        "tpr": 0.595,
+        "flag_rate": [
+          0.349,
+          0.328,
+          0.37
+        ],
+        "fpr": [
+          0.17,
+          0.147,
+          0.193
+        ]
+      },
+      "55<=": {
+        "n": 53,
+        "tpr": 0.6,
+        "flag_rate": [
+          0.321,
+          0.204,
+          0.453
+        ],
+        "fpr": [
+          0.152,
+          0.033,
+          0.286
+        ]
+      }
+    },
+    "gender": {
+      "F": {
+        "n": 2624,
+        "tpr": 0.644,
+        "flag_rate": [
+          0.432,
+          0.413,
+          0.451
+        ],
+        "fpr": [
+          0.252,
+          0.228,
+          0.276
+        ]
+      },
+      "M": {
+        "n": 3276,
+        "tpr": 0.612,
+        "flag_rate": [
+          0.355,
+          0.34,
+          0.372
+        ],
+        "fpr": [
+          0.106,
+          0.092,
+          0.12
+        ]
+      }
+    },
+    "region": {
+      "East Anglian Region": {
+        "n": 607,
+        "tpr": 0.622,
+        "flag_rate": [
+          0.397,
+          0.361,
+          0.439
+        ],
+        "fpr": [
+          0.194,
+          0.152,
+          0.238
+        ]
+      },
+      "East Midlands Region": {
+        "n": 437,
+        "tpr": 0.655,
+        "flag_rate": [
+          0.387,
+          0.339,
+          0.436
+        ],
+        "fpr": [
+          0.173,
+          0.128,
+          0.224
+        ]
+      },
+      "Ireland": {
+        "n": 223,
+        "tpr": 0.571,
+        "flag_rate": [
+          0.332,
+          0.268,
+          0.396
+        ],
+        "fpr": [
+          0.119,
+          0.062,
+          0.183
+        ]
+      },
+      "London Region": {
+        "n": 551,
+        "tpr": 0.664,
+        "flag_rate": [
+          0.443,
+          0.402,
+          0.484
+        ],
+        "fpr": [
+          0.214,
+          0.167,
+          0.262
+        ]
+      },
+      "North Region": {
+        "n": 315,
+        "tpr": 0.599,
+        "flag_rate": [
+          0.337,
+          0.282,
+          0.387
+        ],
+        "fpr": [
+          0.135,
+          0.088,
+          0.186
+        ]
+      },
+      "North Western Region": {
+        "n": 514,
+        "tpr": 0.613,
+        "flag_rate": [
+          0.438,
+          0.397,
+          0.484
+        ],
+        "fpr": [
+          0.207,
+          0.156,
+          0.265
+        ]
+      },
+      "Scotland": {
+        "n": 631,
+        "tpr": 0.552,
+        "flag_rate": [
+          0.323,
+          0.289,
+          0.361
+        ],
+        "fpr": [
+          0.14,
+          0.105,
+          0.178
+        ]
+      },
+      "South East Region": {
+        "n": 355,
+        "tpr": 0.596,
+        "flag_rate": [
+          0.332,
+          0.286,
+          0.379
+        ],
+        "fpr": [
+          0.159,
+          0.113,
+          0.21
+        ]
+      },
+      "South Region": {
+        "n": 564,
+        "tpr": 0.655,
+        "flag_rate": [
+          0.369,
+          0.329,
+          0.408
+        ],
+        "fpr": [
+          0.164,
+          0.123,
+          0.207
+        ]
+      },
+      "South West Region": {
+        "n": 453,
+        "tpr": 0.645,
+        "flag_rate": [
+          0.393,
+          0.345,
+          0.436
+        ],
+        "fpr": [
+          0.155,
+          0.107,
+          0.205
+        ]
+      },
+      "Wales": {
+        "n": 407,
+        "tpr": 0.623,
+        "flag_rate": [
+          0.415,
+          0.367,
+          0.46
+        ],
+        "fpr": [
+          0.171,
+          0.121,
+          0.227
+        ]
+      },
+      "West Midlands Region": {
+        "n": 466,
+        "tpr": 0.624,
+        "flag_rate": [
+          0.412,
+          0.368,
+          0.458
+        ],
+        "fpr": [
+          0.198,
+          0.146,
+          0.251
+        ]
+      },
+      "Yorkshire Region": {
+        "n": 377,
+        "tpr": 0.689,
+        "flag_rate": [
+          0.451,
+          0.399,
+          0.497
+        ],
+        "fpr": [
+          0.193,
+          0.139,
+          0.25
+        ]
+      }
+    },
+    "disab_x_depr": {
+      "disabled & deprived": {
+        "n": 234,
+        "tpr": 0.647,
+        "flag_rate": [
+          0.513,
+          0.445,
+          0.577
+        ],
+        "fpr": [
+          0.259,
+          0.165,
+          0.358
+        ]
+      },
+      "everyone else": {
+        "n": 5666,
+        "tpr": 0.624,
+        "flag_rate": [
+          0.384,
+          0.371,
+          0.398
+        ],
+        "fpr": [
+          0.171,
+          0.157,
+          0.183
+        ]
+      }
+    }
+  },
+  "gaps": {
+    "disability": {
+      "flag_rate": [
+        0.105,
+        0.065,
+        0.148
+      ],
+      "fpr": [
+        0.084,
+        0.03,
+        0.138
+      ],
+      "parity_ratio": 0.783
+    },
+    "deprived": {
+      "flag_rate": [
+        0.104,
+        0.078,
+        0.131
+      ],
+      "fpr": [
+        0.03,
+        0.003,
+        0.062
+      ],
+      "parity_ratio": 0.774
+    },
+    "age_band": {
+      "flag_rate": [
+        0.087,
+        0.044,
+        0.204
+      ],
+      "fpr": [
+        0.023,
+        0.007,
+        0.157
+      ],
+      "parity_ratio": 0.787
+    },
+    "gender": {
+      "flag_rate": [
+        0.077,
+        0.052,
+        0.102
+      ],
+      "fpr": [
+        0.146,
+        0.12,
+        0.172
+      ],
+      "parity_ratio": 0.822
+    },
+    "region": {
+      "flag_rate": [
+        0.128,
+        0.119,
+        0.214
+      ],
+      "fpr": [
+        0.095,
+        0.082,
+        0.188
+      ],
+      "parity_ratio": 0.717
+    },
+    "disab_x_depr": {
+      "flag_rate": [
+        0.128,
+        0.061,
+        0.191
+      ],
+      "fpr": [
+        0.089,
+        0.006,
+        0.188
+      ],
+      "parity_ratio": 0.75
+    }
+  },
+  "five_split_gaps": {
+    "fpr_gap_disability": "0.054 \u00b1 0.027",
+    "flag_gap_disability": "0.100 \u00b1 0.012"
+  },
+  "gender_fpr_by_module": [
+    {
+      "code_module": "AAA",
+      "F": 0.147,
+      "M": 0.161,
+      "share_women": 0.377,
+      "median_clicks": 450.5
+    },
+    {
+      "code_module": "BBB",
+      "F": 0.254,
+      "M": 0.218,
+      "share_women": 0.875,
+      "median_clicks": 170.0
+    },
+    {
+      "code_module": "CCC",
+      "F": 0.169,
+      "M": 0.142,
+      "share_women": 0.242,
+      "median_clicks": 266.0
+    },
+    {
+      "code_module": "DDD",
+      "F": 0.12,
+      "M": 0.069,
+      "share_women": 0.402,
+      "median_clicks": 275.0
+    },
+    {
+      "code_module": "EEE",
+      "F": 0.188,
+      "M": 0.035,
+      "share_women": 0.109,
+      "median_clicks": 448.0
+    },
+    {
+      "code_module": "FFF",
+      "F": 0.074,
+      "M": 0.074,
+      "share_women": 0.18,
+      "median_clicks": 669.0
+    },
+    {
+      "code_module": "GGG",
+      "F": 0.518,
+      "M": 0.643,
+      "share_women": 0.806,
+      "median_clicks": 60.0
+    }
+  ],
+  "proxies": {
+    "disability": {
+      "all_features_auc": 0.553,
+      "strongest_proxy": "early_score",
+      "strongest_proxy_auc": 0.559,
+      "univariate_auc": {
+        "log_clicks": 0.542,
+        "active_days": 0.527,
+        "log_clicks_per_day": 0.547,
+        "first_active_day": 0.506,
+        "forum_share": 0.508,
+        "quiz_share": 0.54,
+        "content_share": 0.5,
+        "early_score": 0.559,
+        "n_early_submissions": 0.531,
+        "num_of_prev_attempts": 0.53,
+        "studied_credits": 0.531
+      }
+    },
+    "deprived": {
+      "all_features_auc": 0.555,
+      "strongest_proxy": "early_score",
+      "strongest_proxy_auc": 0.577,
+      "univariate_auc": {
+        "log_clicks": 0.558,
+        "active_days": 0.558,
+        "log_clicks_per_day": 0.541,
+        "first_active_day": 0.524,
+        "forum_share": 0.528,
+        "quiz_share": 0.528,
+        "content_share": 0.511,
+        "early_score": 0.577,
+        "n_early_submissions": 0.54,
+        "num_of_prev_attempts": 0.512,
+        "studied_credits": 0.516
+      }
+    },
+    "age_band": {
+      "all_features_auc": 0.586,
+      "strongest_proxy": "log_clicks",
+      "strongest_proxy_auc": 0.565,
+      "univariate_auc": {
+        "log_clicks": 0.565,
+        "active_days": 0.549,
+        "log_clicks_per_day": 0.565,
+        "first_active_day": 0.517,
+        "forum_share": 0.542,
+        "quiz_share": 0.521,
+        "content_share": 0.505,
+        "early_score": 0.526,
+        "n_early_submissions": 0.516,
+        "num_of_prev_attempts": 0.501,
+        "studied_credits": 0.553
+      }
+    },
+    "gender": {
+      "all_features_auc": 0.578,
+      "strongest_proxy": "log_clicks",
+      "strongest_proxy_auc": 0.618,
+      "univariate_auc": {
+        "log_clicks": 0.618,
+        "active_days": 0.593,
+        "log_clicks_per_day": 0.61,
+        "first_active_day": 0.548,
+        "forum_share": 0.558,
+        "quiz_share": 0.597,
+        "content_share": 0.584,
+        "early_score": 0.554,
+        "n_early_submissions": 0.502,
+        "num_of_prev_attempts": 0.505,
+        "studied_credits": 0.53
+      }
+    }
+  },
+  "tradeoff": [
+    {
+      "alpha": 0.0,
+      "threshold_disadv": 0.5,
+      "accuracy": 0.7307,
+      "fpr_gap": 0.084,
+      "flag_gap": 0.105,
+      "tpr_disadv": 0.6569
+    },
+    {
+      "alpha": 0.1,
+      "threshold_disadv": 0.504,
+      "accuracy": 0.7305,
+      "fpr_gap": 0.084,
+      "flag_gap": 0.1034,
+      "tpr_disadv": 0.654
+    },
+    {
+      "alpha": 0.2,
+      "threshold_disadv": 0.507,
+      "accuracy": 0.7303,
+      "fpr_gap": 0.08,
+      "flag_gap": 0.0983,
+      "tpr_disadv": 0.6481
+    },
+    {
+      "alpha": 0.3,
+      "threshold_disadv": 0.511,
+      "accuracy": 0.7302,
+      "fpr_gap": 0.0721,
+      "flag_gap": 0.0899,
+      "tpr_disadv": 0.6393
+    },
+    {
+      "alpha": 0.4,
+      "threshold_disadv": 0.515,
+      "accuracy": 0.73,
+      "fpr_gap": 0.0681,
+      "flag_gap": 0.0848,
+      "tpr_disadv": 0.6334
+    },
+    {
+      "alpha": 0.5,
+      "threshold_disadv": 0.518,
+      "accuracy": 0.7298,
+      "fpr_gap": 0.0641,
+      "flag_gap": 0.0798,
+      "tpr_disadv": 0.6276
+    },
+    {
+      "alpha": 0.6,
+      "threshold_disadv": 0.522,
+      "accuracy": 0.7297,
+      "fpr_gap": 0.0602,
+      "flag_gap": 0.0747,
+      "tpr_disadv": 0.6217
+    },
+    {
+      "alpha": 0.7,
+      "threshold_disadv": 0.526,
+      "accuracy": 0.7297,
+      "fpr_gap": 0.0522,
+      "flag_gap": 0.0679,
+      "tpr_disadv": 0.6158
+    },
+    {
+      "alpha": 0.8,
+      "threshold_disadv": 0.53,
+      "accuracy": 0.7295,
+      "fpr_gap": 0.0522,
+      "flag_gap": 0.0663,
+      "tpr_disadv": 0.6129
+    },
+    {
+      "alpha": 0.9,
+      "threshold_disadv": 0.533,
+      "accuracy": 0.7295,
+      "fpr_gap": 0.0522,
+      "flag_gap": 0.0663,
+      "tpr_disadv": 0.6129
+    },
+    {
+      "alpha": 1.0,
+      "threshold_disadv": 0.537,
+      "accuracy": 0.7297,
+      "fpr_gap": 0.0483,
+      "flag_gap": 0.0646,
+      "tpr_disadv": 0.6129
+    }
+  ],
+  "feedback_simulation": {
+    "fail_rate_no_label_mean": {
+      "-0.1": 0.4791,
+      "0.0": 0.4791,
+      "0.1": 0.4791
+    },
+    "fail_rate_no_label_std": {
+      "-0.1": 0.0033,
+      "0.0": 0.0033,
+      "0.1": 0.0033
+    },
+    "fail_rate_with_label_mean": {
+      "-0.1": 0.4403,
+      "0.0": 0.478,
+      "0.1": 0.5122
+    },
+    "fail_rate_with_label_std": {
+      "-0.1": 0.0044,
+      "0.0": 0.0024,
+      "0.1": 0.0041
+    },
+    "precision_measured_mean": {
+      "-0.1": 0.6696,
+      "0.0": 0.7664,
+      "0.1": 0.8541
+    },
+    "precision_measured_std": {
+      "-0.1": 0.0116,
+      "0.0": 0.006,
+      "0.1": 0.0075
+    },
+    "accuracy_measured_mean": {
+      "-0.1": 0.6918,
+      "0.0": 0.7295,
+      "0.1": 0.7637
+    },
+    "accuracy_measured_std": {
+      "-0.1": 0.0054,
+      "0.0": 0.0036,
+      "0.1": 0.0029
+    },
+    "extra_fail_per100_N_mean": {
+      "-0.1": -3.844,
+      "0.0": -0.2223,
+      "0.1": 3.0978
+    },
+    "extra_fail_per100_N_std": {
+      "-0.1": 0.5672,
+      "0.0": 0.3729,
+      "0.1": 0.5498
+    },
+    "extra_fail_per100_Y_mean": {
+      "-0.1": -4.1484,
+      "0.0": 0.9444,
+      "0.1": 5.2277
+    },
+    "extra_fail_per100_Y_std": {
+      "-0.1": 2.4973,
+      "0.0": 2.4801,
+      "0.1": 2.5796
+    }
+  }
+}

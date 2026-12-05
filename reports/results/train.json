@@ -1,0 +1,28 @@
+{
+  "five_splits": {
+    "auc": "0.804 \u00b1 0.007",
+    "accuracy": "0.725 \u00b1 0.004",
+    "f1": "0.684 \u00b1 0.005"
+  },
+  "main_split": {
+    "auc": 0.8063333352904222,
+    "accuracy": 0.7306779661016949,
+    "f1": 0.68970904120289
+  },
+  "coefficients": {
+    "log_clicks": -0.333,
+    "active_days": -0.383,
+    "log_clicks_per_day": 0.336,
+    "first_active_day": -0.052,
+    "forum_share": -0.109,
+    "quiz_share": -0.02,
+    "content_share": -0.147,
+    "early_score": -0.905,
+    "n_early_submissions": -0.182,
+    "num_of_prev_attempts": 0.19,
+    "studied_credits": 0.32
+  },
+  "n_train": 23596,
+  "n_test": 5900,
+  "base_rate": 0.4784038513696772
+}
