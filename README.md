@@ -40,6 +40,8 @@ Dockerfile, .github/workflows/ci.yml, requirements*.txt, run_all.sh
 
 ## How to run
 
+Requires **Python 3.11+** (tested on 3.13).
+
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -52,6 +54,11 @@ from a pinned GitHub mirror (`ehoward1/oulad_data`, commit `d451a05`). Raw data 
 
 All random parts use fixed seeds (`SEED = 42`, `SEEDS = [0..4]`). Results that depend on randomness
 are reported as mean ± std over 5 runs. A full run takes about 15 minutes on a laptop CPU (no GPU needed).
+
+Reproducibility check: a clean run in a `python:3.13-slim` container (Linux, arm64) reproduced Stages 1
+and 3, the at-risk model and the drift results exactly. Stage 2 (VAE / WGAN-GP) numbers moved only in the
+third decimal (e.g. WGAN-GP C2ST AUC 0.602 ± 0.030 vs 0.608 ± 0.025), always inside the reported std:
+PyTorch training is not bit-identical across CPU types even with fixed seeds.
 
 ### API
 
