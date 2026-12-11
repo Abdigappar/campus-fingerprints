@@ -7,3 +7,4 @@ pandas==3.0.5
 numpy==2.5.3
 scipy==1.18.1
 joblib==1.6.0
+pyarrow==26.0.1   # the saved model holds pandas arrow-backed strings
