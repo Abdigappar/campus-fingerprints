@@ -81,6 +81,20 @@ docker build -t campus-fingerprints .
 docker run -p 8000:8000 campus-fingerprints
 ```
 
+### Public deployment (Hugging Face Spaces)
+
+The same Docker image runs as a public Hugging Face Docker Space (only the API, the two small
+models and `src/` are uploaded; no data):
+
+```bash
+./deploy/deploy_hf_space.sh            # asks for a HF write token, creates/updates the Space
+```
+
+`deploy/hf_space_README.md` is the Space's config (`sdk: docker`, `app_port: 8000`, opens at `/docs`).
+The upload goes through `huggingface_hub` inside a container, because the Hub refuses binary
+`.joblib` files sent with a plain `git push`. Rollback: rerun the script from an older commit, or revert
+the Space's last commit on its *Files* page.
+
 ### Tests, lint, MLflow
 
 ```bash
@@ -130,7 +144,8 @@ every deployed image is tagged with the git commit SHA.
 
 ## Use of AI tools
 
-An AI assistant (Claude, Anthropic) was used to help draft code structure, the report text and this
+An AI assistant (Claude, Anthropic) was used to help draft code structure, the report text, the
+Hugging Face deployment script and this
 README. All code was run and checked by the author, every number comes from the scripts in this
 repository, and the author can explain and reproduce every part.
 
