@@ -35,6 +35,7 @@ tests/                    11 pytest tests (API, validation, privacy rules, drift
 models/                   trained models used by the API (small .joblib files)
 reports/figures, reports/results      every figure and every number of the report (JSON)
 docs/example_request.json             a real 30-student group to try the API
+app/streamlit_app.py                  public group-level dashboard (Streamlit), same privacy rules as the API
 Dockerfile, .github/workflows/ci.yml, requirements*.txt, run_all.sh
 ```
 
@@ -81,25 +82,26 @@ docker build -t campus-fingerprints .
 docker run -p 8000:8000 campus-fingerprints
 ```
 
-### Public deployment (Hugging Face Spaces)
+### Public dashboard (Streamlit Community Cloud)
 
-The same Docker image runs as a public Hugging Face Docker Space (only the API, the two small
-models and `src/` are uploaded; no data):
+`app/streamlit_app.py` is a group-level dashboard. Its group report calls the same `predict` function
+as the API, so the privacy rules are identical; a second tab shows the main figures of Stages 1-4.
 
 ```bash
-./deploy/deploy_hf_space.sh            # asks for a HF write token, creates/updates the Space
+pip install -r app/requirements.txt
+streamlit run app/streamlit_app.py                      # http://localhost:8501
 ```
 
-`deploy/hf_space_README.md` is the Space's config (`sdk: docker`, `app_port: 8000`, opens at `/docs`).
-The upload goes through `huggingface_hub` inside a container, because the Hub refuses binary
-`.joblib` files sent with a plain `git push`. Rollback: rerun the script from an older commit, or revert
-the Space's last commit on its *Files* page.
+Deployed on Streamlit Community Cloud from this repository (entrypoint `app/streamlit_app.py`,
+Python 3.13, dependencies from `app/requirements.txt`). Every push to `main` redeploys it; rollback =
+`git revert` the bad commit. (A Hugging Face Docker Space was tried first, but on the free tier
+Docker Spaces now require a PRO subscription.)
 
 ### Tests, lint, MLflow
 
 ```bash
 pytest -v
-ruff check src tests
+ruff check src tests app
 mlflow ui --backend-store-uri sqlite:///mlflow.db       # after `python -m src.train`
 ```
 
@@ -145,7 +147,7 @@ every deployed image is tagged with the git commit SHA.
 ## Use of AI tools
 
 An AI assistant (Claude, Anthropic) was used to help draft code structure, the report text, the
-Hugging Face deployment script and this
+Streamlit dashboard and this
 README. All code was run and checked by the author, every number comes from the scripts in this
 repository, and the author can explain and reproduce every part.
 
