@@ -30,6 +30,35 @@ st.caption("ML II final project (RK2), variant 8 · public anonymised OULAD data
 st.info("**Thesis:** labelling a student as at-risk can create the risk it predicts. "
         "This dashboard therefore reports **groups only**: never a single student.")
 
+
+def show_group_report(group: pd.DataFrame) -> None:
+    """Validate the group like the API does and show the group-level report.
+
+    Returns early instead of calling st.stop(), which would also blank the other tabs.
+    """
+    try:
+        req = GroupRequest(students=group.to_dict(orient="records"))
+    except ValidationError as exc:
+        st.error(f"Request refused ({exc.error_count()} problem(s)). The same request to the API "
+                 "would get HTTP 422.")
+        st.json([{"where": e["loc"], "problem": e["msg"]} for e in exc.errors()][:10])
+        return
+    res = predict(req)
+    c1, c2 = st.columns(2)
+    c1.metric("Students in the group", res.n_students)
+    c2.metric("Share flagged at-risk by the early-warning model", f"{res.share_flagged_at_risk:.1%}")
+    table = pd.DataFrame([p.model_dump() for p in res.profiles]).rename(columns={
+        "profile": "Profile", "n_students": "Students", "share_of_group": "Share of group",
+        "share_flagged_at_risk": "Share flagged at-risk"})
+    table["Students"] = table["Students"].astype(str)
+    st.dataframe(table, hide_index=True, width="stretch")
+    shown = table.dropna(subset=["Share of group"]).set_index("Profile")["Share of group"]
+    if len(shown):
+        st.bar_chart(shown, horizontal=True)
+    st.caption(f"Profiles with fewer than {MIN_CELL} students are shown as \"<{MIN_CELL}\". "
+               f"Model version {res.model_version}. {res.disclaimer}")
+
+
 tab_report, tab_findings, tab_about = st.tabs(["Group report", "Project findings", "Privacy rules"])
 
 # ---------------------------------------------------------------- group report
@@ -45,31 +74,10 @@ with tab_report:
     missing = [c for c in COLUMNS if c not in group.columns]
     if missing:
         st.error(f"Missing columns: {', '.join(missing)}")
-        st.stop()
-    group = st.data_editor(group[COLUMNS], num_rows="dynamic", width="stretch", height=260)
-
-    if st.button("Build group report", type="primary"):
-        try:
-            req = GroupRequest(students=group.to_dict(orient="records"))
-        except ValidationError as exc:
-            st.error(f"Request refused ({exc.error_count()} problem(s)). The same request to the API "
-                     "would get HTTP 422.")
-            st.json([{"where": e["loc"], "problem": e["msg"]} for e in exc.errors()][:10])
-            st.stop()
-        res = predict(req)
-        c1, c2 = st.columns(2)
-        c1.metric("Students in the group", res.n_students)
-        c2.metric("Share flagged at-risk by the early-warning model", f"{res.share_flagged_at_risk:.1%}")
-        table = pd.DataFrame([p.model_dump() for p in res.profiles]).rename(columns={
-            "profile": "Profile", "n_students": "Students", "share_of_group": "Share of group",
-            "share_flagged_at_risk": "Share flagged at-risk"})
-        table["Students"] = table["Students"].astype(str)
-        st.dataframe(table, hide_index=True, width="stretch")
-        shown = table.dropna(subset=["Share of group"]).set_index("Profile")["Share of group"]
-        if len(shown):
-            st.bar_chart(shown, horizontal=True)
-        st.caption(f"Profiles with fewer than {MIN_CELL} students are shown as \"<{MIN_CELL}\". "
-                   f"Model version {res.model_version}. {res.disclaimer}")
+    else:
+        group = st.data_editor(group[COLUMNS], num_rows="dynamic", width="stretch", height=260)
+        if st.button("Build group report", type="primary"):
+            show_group_report(group)
 
 # ---------------------------------------------------------------- findings
 with tab_findings:
