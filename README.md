@@ -4,6 +4,8 @@
 
 > **Thesis:** *Labelling a student as at-risk can create the risk it predicts.*
 
+**Live dashboard:** https://campus-fingerprints-zu6ljdgspgmws3gdjxmnmu.streamlit.app (group-level only, see *Public dashboard* below)
+
 A university wants to understand how students use online learning services **without surveilling
 individuals**. Using the public, anonymised OULAD dataset we
 
@@ -92,7 +94,8 @@ pip install -r app/requirements.txt
 streamlit run app/streamlit_app.py                      # http://localhost:8501
 ```
 
-Deployed on Streamlit Community Cloud from this repository (entrypoint `app/streamlit_app.py`,
+Deployed on Streamlit Community Cloud at
+https://campus-fingerprints-zu6ljdgspgmws3gdjxmnmu.streamlit.app from this repository (entrypoint `app/streamlit_app.py`,
 Python 3.13, dependencies from `app/requirements.txt`). Every push to `main` redeploys it; rollback =
 `git revert` the bad commit. (A Hugging Face Docker Space was tried first, but on the free tier
 Docker Spaces now require a PRO subscription.)
